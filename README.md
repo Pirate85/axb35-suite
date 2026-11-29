@@ -1,5 +1,9 @@
 # ec-su_axb35-linux – Fan Control & System Monitor
 
+[![Python Syntax & Lint](https://github.com/Pirate85/axb35-suite/actions/workflows/python-lint.yml/badge.svg?branch=main)](https://github.com/Pirate85/axb35-suite/actions/workflows/python-lint.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/Pirate85/axb35-suite?label=Release&color=blue)](https://github.com/Pirate85/axb35-suite/releases/latest)
+[![License: GPL v2](https://img.shields.io/badge/License-GPL_v2-blue.svg)](LICENSE)
+
 Linux fan control and system monitoring for the **Sixunited AXB35-02** embedded controller board, found in AMD Strix Halo (Ryzen AI Max+) mini PCs.
 
 **Compatible hardware:** GMKtec EVO-X2 · Bosgame M5 · FEVM FA-EX9 · Peladn YO1 · NIMO AI MiniPC · Corsair AI Workstation 300
@@ -101,10 +105,10 @@ A single-file Python/Tkinter app (standard library only) that combines **live sy
 
 ```bash
 # Quick test:
-python3 ./python-gui/axb35_monitor_gui.py
+python3 ./python-gui/ec-su_axb35-linux-gui.py
 
 # Install system-wide (optional):
-sudo install -m 755 ./python-gui/axb35_monitor_gui.py /usr/local/bin/axb35-system-monitor
+sudo install -m 755 ./python-gui/ec-su_axb35-linux-gui.py /usr/local/bin/axb35-system-monitor
 cp ./python-gui/axb35-monitor.desktop ~/.local/share/applications/
 ```
 

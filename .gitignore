@@ -58,3 +58,4 @@ compile_commands.json
 *.bak
 packaging/dist/
 __pycache__/
+.session_context/

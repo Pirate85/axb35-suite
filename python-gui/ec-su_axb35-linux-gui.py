@@ -32,13 +32,11 @@ def ensure_root():
 
 ensure_root()
 
-import argparse
 import json
 import tkinter as tk
-from tkinter import ttk, messagebox, filedialog
+from tkinter import ttk, messagebox
 import threading
 import queue
-import os
 
 CONFIG_PATH = "/etc/ec-fan-control.json"
 BASE_PATH = "/sys/class/ec_su_axb35"
